@@ -1,0 +1,27 @@
+<mujoco model="ur3e_basketball_scene">
+    <include file="mujoco/universal_robots_ur3e/ur3e.xml"/>
+    <compiler meshdir="mujoco/universal_robots_ur3e/assets/"/>
+    
+<statistic center="0.3 0 0.4" extent="1.5"/>
+
+    <visual>
+        <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+    </visual>
+
+    <worldbody>
+        <!-- Ground Plane -->
+        <geom name="floor" type="plane" size="5 5 0.1" rgba="0.8 0.8 0.8 1"/>
+
+        <!-- Basketball -->
+        <body name="basketball" pos="0.3 0 0.2">
+            <freejoint name="ball_joint"/>
+            <geom name="ball_geom" type="sphere" size="0.12" mass="0.6" rgba="0.9 0.4 0.1 1"/>
+        </body>
+
+        <!-- Basketball Hoop Rim (Using Cylinder) -->
+        <body name="hoop" pos="2.0 0 1.5">
+            <!-- size="radius half-height" -->
+            <geom name="rim" type="cylinder" size="0.22 0.015" rgba="1 0 0 1"/>
+        </body>
+    </worldbody>
+</mujoco>
