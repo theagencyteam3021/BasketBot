@@ -34,6 +34,8 @@ from __future__ import annotations
 import math
 import threading
 import time
+import pygame
+pygame.mixer.init()
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -461,6 +463,8 @@ def rehearse(robot, p: ThrowPlan, rig: Rig, safe_q, fraction=0.15):
 
 def throw(robot, p: ThrowPlan, rig: Rig, safe_q, confirm=True):
     """Execute a planned throw. Returns the joint log."""
+    sound = pygame.mixer.Sound("alarm.mp3")
+    sound.play()
     assert p.omega <= URRTDE_MAX_JOINT_SPEED and p.accel <= URRTDE_MAX_JOINT_ACCEL
     _preflight(robot, rig)
 
