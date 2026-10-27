@@ -506,6 +506,6 @@ if __name__ == "__main__":
          inputStr = ""
          while inputStr.lower() != "q":
             log = throw(robot, p, rig, SAFE_Q)
-            print("returning home...")
-            inputStr = input("Fire Again? Enter 'Q' to quit")
+            inputStr = input("Prime again?'Q' to quit")
+            print("Priming...")
 
