@@ -14,6 +14,9 @@ with mujoco.viewer.launch_passive(model, data) as viewer:
         # Step physics forward
         mujoco.mj_step(model, data)
 
+        # Running code
+        pass
+
         # Sync the viewer with current state
         viewer.sync()
 
