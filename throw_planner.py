@@ -57,8 +57,8 @@ class Rig:
     drag_coeff: float = 0.50          # sphere ~0.47-0.5; calibrate if needed
 
     # Everything bolted to the flange incl. ball. WEIGH IT.
-    payload_mass: float = 0.45        # kg
-    payload_cog: tuple = (0.20, 0.0, 0.03)   # m, in flange frame
+    payload_mass: float = 0.45        # kg TODO: get real avlue
+    payload_cog: tuple = (0.20, 0.0, 0.03)   # m, in flange frame TODO: get real value
 
     # Joints that swing: (base, shoulder, elbow, wrist1, wrist2, wrist3)
     swing: tuple = (0, 1, 1, 1, 0, 1)
@@ -74,7 +74,7 @@ class Rig:
     # Base frame origin is at the bottom of the base, i.e. the table surface.
     z_min: float = 0.08
 
-    # Acceptable launch elevations
+    # Acceptable launch elevations TODO: get real values
     elev_min_deg: float = 25.0
     elev_max_deg: float = 70.0
 

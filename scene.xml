@@ -15,11 +15,7 @@
         <!-- Basketball -->
         <body name="basketball" pos="0.3 0 0.2">
             <freejoint name="ball_joint"/>
-<<<<<<< HEAD
             <geom name="ball_geom" type="sphere" size="0.06235" mass="0.0202709 rgba="0.9 0.4 0.1 1"/>
-=======
-            <geom name="ball_geom" type="sphere" size="0.06235962963" mass="0.020270959016473" rgba="0.9 0.4 0.1 1"/>
->>>>>>> e89a3c5973bb729da9a35ab924552d8aa2eeb1a5
         </body>
 
         <!-- Basketball Hoop Rim (Using Cylinder) -->
