@@ -51,7 +51,6 @@ class Rig:
     # flange plane), z = out of the flange (clamp thickness). Measure from the
     # flange centre to the centre of the ball sitting in the cup.
     ball_in_flange: tuple = (0.56, 0.0, 0.03)
-
     ball_mass: float = 0.020          # kg
     ball_diameter: float = 0.062      # m
     drag_coeff: float = 0.50          # sphere ~0.47-0.5; calibrate if needed
@@ -504,8 +503,9 @@ if __name__ == "__main__":
     ]  # a pose near the windup, reachable without hitting anything
     with UniversalRobot("10.30.21.100") as robot:
          #rehearse(robot, p, rig, SAFE_Q)    # first, without ball
-         
-         log = throw(robot, p, rig, SAFE_Q)
-         print("returning home...")
-
+         inputStr = ""
+         while inputStr.lower() != "q":
+            log = throw(robot, p, rig, SAFE_Q)
+            print("returning home...")
+            inputStr = input("Fire Again? Enter 'Q' to quit")
 
