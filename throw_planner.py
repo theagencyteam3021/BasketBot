@@ -44,9 +44,6 @@ URRTDE_MAX_JOINT_SPEED = 3.14     # ur_rtde rejects moveJ above this
 URRTDE_MAX_JOINT_ACCEL = 40.0
 
 
-# =============================================================================
-# configuration - MEASURE these, the defaults are guesses
-# =============================================================================
 
 @dataclass
 class Rig:
